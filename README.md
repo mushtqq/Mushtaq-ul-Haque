@@ -1,2 +1,2 @@
 # Mushtaq-ul-Haque
-Introduction video 
+A motivated Computer Science student from VIT Bhopal University with a strong interest in machine learning, programming, and problem-solving. Experienced in working on real-world projects like an eye disease detection system, with a focus on applying technology to solve practical challenges. Passionate about continuous learning, innovation, and building a successful career in the tech industry.
